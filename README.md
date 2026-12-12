@@ -29,6 +29,7 @@ The founding board (board 01) names the drive **QUVACY DRIVE**; the project's pr
 - `ROADMAP.md` — V1 Terabytes → V2 Petabytes → V3 Exabytes → V4 Zettabytes+.
 - `PROCLAMATION.md` — the Proclamation of Foundation and the Establishment Proclamation.
 - `boards/` — the ten founding design boards, unaltered.
+- `EDITION-2.md` — **The Achievable Edition**: the realistic road — the First Law of the Vault, the Rosetta Layer, V1 as a silica-glass ark, the Two-Plate Rule, and the Future Media Bay.
 
 ## The SG Storage lineup
 
