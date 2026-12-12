@@ -42,3 +42,9 @@ V1 is specialist equipment, made in small numbers for institutions — embassies
 | V2 | Petabytes — plate library cabinet | Robotic libraries, as tape libraries work now |
 | V3 | Exabytes — archive centers | Many cabinets, one librarian standard |
 | V4 | Zettabytes+ — network of vaults | A horizon marker, named as a horizon |
+
+## Edition 0 — the vault that already lives
+
+*The founder, Dec 12, 2026: "Google Drive is our SG VAULT."*
+
+Before V1, there is V0 — and it is already running. The SG VAULT's living form today is the founder's Google Drive: the Engine Room's ten guarded rooms, the nightly QUENNE BACKUP, the fleet's films and keepsakes, held under Vault protection (2-Step Verification, owner-only rooms, a fingerprint manifest, a weekly integrity patrol). The crystal drive is the vault's *future body*; the vault itself — the guarded home of everything the fleet must not lose — already exists. V0 is the proof of need, and the archive V1 will one day inherit.
