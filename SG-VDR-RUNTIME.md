@@ -5,7 +5,7 @@
 ## Planes
 
 - **Assistant Plane** — AI Virtual Assistant · Connectivity & Exchange
-- **Intelligence Plane** — TRINITY AI · SG Cyber Shields · Content Addressed Store · HotCache · CrystalCore FS
+- **Intelligence Plane** — TRIAD AI · SG Cyber Shields · Content Addressed Store · HotCache · CrystalCore FS
 - **Security Plane** — SG Shield-3 (Ops) · SG Shield-2 (Data) · CrystalCore FS
 
 All three planes run over a **Micro-Kernel & HAL**, under **Governance**.
